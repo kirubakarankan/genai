@@ -1,2 +1,2 @@
 # GenAI
-GenAI Projects for DevOps Engineer
+Small generative AI projects for DevOps work. The scripts are in [learnings](learnings).
